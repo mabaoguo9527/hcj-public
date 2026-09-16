@@ -8,7 +8,7 @@
 //     </html>
 //   );
 // }
-export default function RootLayout({ children, chart, stats }: LayoutProps<"/">) {
+export default function RootLayout({ children, chart, stats, modal }: LayoutProps<"/">) {
   return (
     <html lang="en">
       <body>
@@ -17,6 +17,7 @@ export default function RootLayout({ children, chart, stats }: LayoutProps<"/">)
           <aside>{chart}</aside>
           <aside>{stats}</aside>
         </main>
+        {modal}
       </body>
     </html>
   );
