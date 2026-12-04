@@ -9,6 +9,7 @@
   "dev:next": "pnpm --filter demo-next dev",
     "build": "pnpm -r build",
     "lint": "pnpm -r lint",
-    "typecheck": "pnpm -r typecheck"
+    "typecheck": "pnpm -r typecheck",
+    "test:dsh": "pnpm --filter dsh-plugin-tests dsh-llm && pnpm --filter dsh-plugin-tests dsh-deepseek-auth && pnpm --filter dsh-plugin-tests dsh-credentials && pnpm --filter dsh-plugin-tests dsh-deepseek-account && pnpm --filter dsh-plugin-tests dsh-authorization"
   }
 }

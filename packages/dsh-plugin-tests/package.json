@@ -1,0 +1,22 @@
+{
+  "name": "dsh-plugin-tests",
+  "private": true,
+  "type": "module",
+  "description": "DSH 插件相关的测试代码：ctx.llm、ctx.deepseekAuth、ctx.credentials、适配器注册、流式调用等",
+  "scripts": {
+    "dsh-llm": "node src/dsh-llm/minimal.js",
+    "dsh-deepseek-auth": "node src/dsh-deepseek-auth/minimal.js",
+    "dsh-credentials": "node src/dsh-credentials/minimal.js",
+    "dsh-deepseek-account": "node src/dsh-deepseek-account/minimal.js",
+    "dsh-authorization": "node src/dsh-authorization/minimal.js"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-llm": "link:/Users/gatesma/project/harness/deepseek-harness/packages/llm/llm",
+    "@deepseek-ai/dsh-deepseek-auth": "link:/Users/gatesma/project/harness/deepseek-harness/packages/account/deepseek-auth",
+    "@deepseek-ai/dsh-deepseek-account": "link:/Users/gatesma/project/harness/deepseek-harness/packages/account/deepseek-account",
+    "@deepseek-ai/dsh-authorization": "link:/Users/gatesma/project/harness/deepseek-harness/packages/credentials/authorization",
+    "@deepseek-ai/dsh-credentials": "link:/Users/gatesma/project/harness/deepseek-harness/packages/credentials/credentials",
+    "@deepseek-ai/dsh-credentials-local": "link:/Users/gatesma/project/harness/deepseek-harness/packages/credentials/credentials-local",
+    "@deepseek-ai/cordis": "link:/Users/gatesma/project/harness/deepseek-harness/vendor/cordis"
+  }
+}

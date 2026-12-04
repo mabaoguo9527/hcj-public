@@ -373,6 +373,30 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
 
+  packages/dsh-plugin-tests:
+    dependencies:
+      '@deepseek-ai/cordis':
+        specifier: link:/Users/gatesma/project/harness/deepseek-harness/vendor/cordis
+        version: link:../../../../harness/deepseek-harness/vendor/cordis
+      '@deepseek-ai/dsh-authorization':
+        specifier: link:/Users/gatesma/project/harness/deepseek-harness/packages/credentials/authorization
+        version: link:../../../../harness/deepseek-harness/packages/credentials/authorization
+      '@deepseek-ai/dsh-credentials':
+        specifier: link:/Users/gatesma/project/harness/deepseek-harness/packages/credentials/credentials
+        version: link:../../../../harness/deepseek-harness/packages/credentials/credentials
+      '@deepseek-ai/dsh-credentials-local':
+        specifier: link:/Users/gatesma/project/harness/deepseek-harness/packages/credentials/credentials-local
+        version: link:../../../../harness/deepseek-harness/packages/credentials/credentials-local
+      '@deepseek-ai/dsh-deepseek-account':
+        specifier: link:/Users/gatesma/project/harness/deepseek-harness/packages/account/deepseek-account
+        version: link:../../../../harness/deepseek-harness/packages/account/deepseek-account
+      '@deepseek-ai/dsh-deepseek-auth':
+        specifier: link:/Users/gatesma/project/harness/deepseek-harness/packages/account/deepseek-auth
+        version: link:../../../../harness/deepseek-harness/packages/account/deepseek-auth
+      '@deepseek-ai/dsh-llm':
+        specifier: link:/Users/gatesma/project/harness/deepseek-harness/packages/llm/llm
+        version: link:../../../../harness/deepseek-harness/packages/llm/llm
+
   packages/my-next-app:
     dependencies:
       next:
