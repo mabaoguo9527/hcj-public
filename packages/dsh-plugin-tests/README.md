@@ -10,7 +10,9 @@ src/
 ├── dsh-deepseek-auth/    # @deepseek-ai/dsh-deepseek-auth：候选种类、请求鉴权、路由连接
 ├── dsh-credentials/      # @deepseek-ai/dsh-credentials：挂真实文件服务，读本机凭据（无 mock）
 ├── dsh-deepseek-account/ # @deepseek-ai/dsh-deepseek-account：真实账号状态、平台资料/余额
-└── dsh-authorization/    # @deepseek-ai/dsh-authorization：注册流程并真跑一次授权（临时凭据文件）
+├── dsh-authorization/    # @deepseek-ai/dsh-authorization：注册流程并真跑一次授权（临时凭据文件）
+├── dsh-llm-deepseek-api-key/  # @deepseek-ai/dsh-llm-deepseek-api-key：注册 deepseek-official 路由，真拉官方模型清单并流式调用
+└── dsh-llm-deepseek-account/  # @deepseek-ai/dsh-llm-deepseek-account：注册 deepseek-account 路由，用本机账号 token 真调接口
 ```
 
 ## 运行
@@ -22,6 +24,8 @@ pnpm --filter dsh-plugin-tests dsh-deepseek-auth           # 只跑 dsh-deepseek
 pnpm --filter dsh-plugin-tests dsh-credentials             # 只跑 dsh-credentials（读本机真实凭据）
 pnpm --filter dsh-plugin-tests dsh-deepseek-account        # 只跑 dsh-deepseek-account（真调平台接口）
 pnpm --filter dsh-plugin-tests dsh-authorization           # 只跑 dsh-authorization（真实注册/提交/撤销）
+pnpm --filter dsh-plugin-tests dsh-llm-deepseek-api-key    # 只跑 API-key 路由（真拉官方 /models + 真发一次请求）
+pnpm --filter dsh-plugin-tests dsh-llm-deepseek-account    # 只跑账号路由（用本机账号 token 真拉 /models + 真发一次请求）
 ```
 
 ## 依赖说明

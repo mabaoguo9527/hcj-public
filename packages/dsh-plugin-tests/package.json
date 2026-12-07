@@ -8,10 +8,14 @@
     "dsh-deepseek-auth": "node src/dsh-deepseek-auth/minimal.js",
     "dsh-credentials": "node src/dsh-credentials/minimal.js",
     "dsh-deepseek-account": "node src/dsh-deepseek-account/minimal.js",
-    "dsh-authorization": "node src/dsh-authorization/minimal.js"
+    "dsh-authorization": "node src/dsh-authorization/minimal.js",
+    "dsh-llm-deepseek-api-key": "node src/dsh-llm-deepseek-api-key/minimal.js",
+    "dsh-llm-deepseek-account": "node src/dsh-llm-deepseek-account/minimal.js"
   },
   "dependencies": {
     "@deepseek-ai/dsh-llm": "link:/Users/gatesma/project/harness/deepseek-harness/packages/llm/llm",
+    "@deepseek-ai/dsh-llm-deepseek-api-key": "link:/Users/gatesma/project/harness/deepseek-harness/packages/llm/llm-deepseek-api-key",
+    "@deepseek-ai/dsh-llm-deepseek-account": "link:/Users/gatesma/project/harness/deepseek-harness/packages/llm/llm-deepseek-account",
     "@deepseek-ai/dsh-deepseek-auth": "link:/Users/gatesma/project/harness/deepseek-harness/packages/account/deepseek-auth",
     "@deepseek-ai/dsh-deepseek-account": "link:/Users/gatesma/project/harness/deepseek-harness/packages/account/deepseek-account",
     "@deepseek-ai/dsh-authorization": "link:/Users/gatesma/project/harness/deepseek-harness/packages/credentials/authorization",

@@ -396,6 +396,12 @@ importers:
       '@deepseek-ai/dsh-llm':
         specifier: link:/Users/gatesma/project/harness/deepseek-harness/packages/llm/llm
         version: link:../../../../harness/deepseek-harness/packages/llm/llm
+      '@deepseek-ai/dsh-llm-deepseek-account':
+        specifier: link:/Users/gatesma/project/harness/deepseek-harness/packages/llm/llm-deepseek-account
+        version: link:../../../../harness/deepseek-harness/packages/llm/llm-deepseek-account
+      '@deepseek-ai/dsh-llm-deepseek-api-key':
+        specifier: link:/Users/gatesma/project/harness/deepseek-harness/packages/llm/llm-deepseek-api-key
+        version: link:../../../../harness/deepseek-harness/packages/llm/llm-deepseek-api-key
 
   packages/my-next-app:
     dependencies:
@@ -2955,6 +2961,7 @@ packages:
   eslint@9.39.5:
     resolution: {integrity: sha512-DgZS62aPLXKlnxILS/AYCoRvHaZeXceIzlXPkkGGzJWSow1aEk0lbTlxUSlyjC8jcaKxAdOnTDz+o1JFSBsyjw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    deprecated: This version is no longer supported. Please see https://eslint.org/version-support for other options.
     hasBin: true
     peerDependencies:
       jiti: '*'
@@ -8867,8 +8874,7 @@ snapshots:
 
   undici-types@6.21.0: {}
 
-  undici-types@8.9.0:
-    optional: true
+  undici-types@8.9.0: {}
 
   undici@8.9.0: {}
 
